@@ -12,7 +12,10 @@
 
 ## 目录
 
-_文章会在添加后陆续列在这里。_
+同一个问题，问不同的 AI —— [`essays/`](essays/)：
+
+- [Claude](essays/claude.md)
+- [DeepSeek](essays/deepseek.md)
 
 ## 许可
 

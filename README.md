@@ -12,7 +12,10 @@ This repository collects short essays, notes, and reflections on AI, technology,
 
 ## Contents
 
-_Essays will be listed here as they're added._
+Same question, different AIs — [`essays/`](essays/):
+
+- [Claude](essays/claude.md)
+- [DeepSeek](essays/deepseek.md)
 
 ## License
 
